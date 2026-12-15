@@ -4,18 +4,185 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="OXt3zqna3qca6OGHvteQj5tlnE-elrM16HfbRmZAhCA" />
-  <title>BRAIN2</title>
+  <title>BRAIN2 — notes, repos, calendars, boards and agents in one desktop app</title>
+  <meta name="description" content="BRAIN2 is a free, open-source desktop app for your notes, git repos, calendars, kanban boards and AI agents. Your data stays in plain folders on your computer.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <main class="wrap">
-    <section class="hero">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="">BRAIN2</a>
+      <nav>
+        <a href="#modules">Modules</a>
+        <a href="#start">Get started</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/brain2app/app-brain2">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
       <img src="assets/icon.png" alt="BRAIN2 logo">
       <h1>BRAIN2</h1>
-      <p>Coming soon.</p>
-      <p style="margin-top:28px;font-size:15px"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
+      <p>One desktop app for your notes, code repos, calendars, boards and AI agents.</p>
+      <p class="small">Free and open source. Your data stays in plain folders on your computer.</p>
+      <div class="cta">
+        <a class="btn primary" id="cta-main" href="https://github.com/brain2app/app-brain2/releases/latest">Download</a>
+        <a class="btn" href="#download">All downloads</a>
+      </div>
+      <p class="small version">Latest version <span class="js-version">0.1.1</span> · macOS, Windows, Linux</p>
+    </section>
+
+    <figure class="shot wide">
+      <a href="assets/screens/home.jpg"><img src="assets/screens/home.jpg" alt="BRAIN2 home screen with the list of modules" width="1600" height="1000"></a>
+    </figure>
+
+    <section class="wrap">
+      <h2>What it is</h2>
+      <p>BRAIN2 puts the tools you use every day in one window: Markdown notes, git repos, calendars,
+        kanban boards, and agents that can do work for you. Everything is stored as normal files or in git,
+        so you can still open it with other tools.</p>
+      <p>It's an early version. Most modules work today; one is still on the way. Details below.</p>
+    </section>
+
+    <section class="wrap" id="modules">
+      <h2>Modules</h2>
+
+      <article class="module">
+        <h3>Vaults</h3>
+        <p>A vault is a folder of Markdown notes. If you've used Obsidian, it will feel familiar: links between
+          notes, backlinks, tags, search, a graph view, kanban files and Excalidraw drawings. Existing Obsidian
+          vaults open as they are. You can keep several vaults open and sync each one to a git remote.</p>
+        <figure class="shot"><a href="assets/screens/vault.jpg"><img src="assets/screens/vault.jpg" alt="A note open in a vault, with backlinks on the right" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Repos</h3>
+        <p>Add a repo you already have, clone one, or create a new one. Browse files, commits, branches, tags and
+          pull requests. Every action runs in a visible terminal with your own git and GitHub CLI, so you always
+          see exactly what was done.</p>
+        <figure class="shot"><a href="assets/screens/repo.jpg"><img src="assets/screens/repo.jpg" alt="Commit history of a repo" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Calendars</h3>
+        <p>Put Google, Microsoft 365 and iCloud calendars together with your own local events in one view.
+          Events from those accounts are read-only for now: you edit them in the original app.</p>
+        <figure class="shot"><a href="assets/screens/calendar.jpg"><img src="assets/screens/calendar.jpg" alt="Month view of a calendar" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Boards</h3>
+        <p>Kanban boards saved as Markdown. A board can also be a GitHub project, a kanban file from one of your
+          vaults, or several boards shown as one.</p>
+        <figure class="shot"><a href="assets/screens/board.jpg"><img src="assets/screens/board.jpg" alt="A kanban board with three lists" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Echoes</h3>
+        <p>Echoes are your agents. You give each one a purpose, a personality and some guidelines. An echo runs
+          either on an API model (any OpenAI-compatible endpoint, including local ones like Ollama) or in the
+          terminal with Claude Code, Codex or OpenCode.</p>
+        <figure class="shot"><a href="assets/screens/echo.jpg"><img src="assets/screens/echo.jpg" alt="Setting up an echo that runs Claude Code" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Workflow</h3>
+        <p>Connect steps on a canvas. When something happens (a schedule, a changed file, a new commit,
+          a calendar event), do something: ask an echo, write or update a note, run a command. Workflows run
+          while BRAIN2 is open.</p>
+        <figure class="shot"><a href="assets/screens/workflow.jpg"><img src="assets/screens/workflow.jpg" alt="A workflow that runs every Friday at 17:00" loading="lazy" width="1600" height="1000"></a></figure>
+      </article>
+
+      <article class="module">
+        <h3>Message queues <span class="tag">coming later</span></h3>
+        <p>Not available yet. It shows in the app as "coming soon".</p>
+      </article>
+    </section>
+
+    <section class="wrap" id="start">
+      <h2>Get started</h2>
+      <ol class="steps">
+        <li><strong>Download</strong> the file for your system <a href="#download">below</a>.</li>
+        <li><strong>Install.</strong>
+          <ul>
+            <li>macOS: unzip and move BRAIN2 to Applications. The app isn't signed by Apple yet, so the first
+              launch is blocked. Open <em>System Settings → Privacy &amp; Security</em> and click <em>Open Anyway</em>.</li>
+            <li>Windows: run the installer. If SmartScreen shows up, click <em>More info → Run anyway</em>.</li>
+            <li>Linux: make the AppImage executable (<code>chmod +x</code>) and run it.</li>
+          </ul>
+        </li>
+        <li><strong>Create a vault</strong>, or open a notes folder you already have.</li>
+        <li><strong>Optional:</strong> click the gear at the bottom left to connect your Google, Microsoft, iCloud
+          or Notion accounts, and to back up to a git repo you own.</li>
+      </ol>
+      <p>A terminal is always one shortcut away: <kbd>Ctrl</kbd>+<kbd>`</kbd>. Right-click any module to open it in its own window.</p>
+    </section>
+
+    <section class="wrap" id="privacy">
+      <h2>Your data</h2>
+      <p>No account and no tracking. Notes, boards, echoes and workflows are files on your computer. If you turn on
+        sync, they go to a git repo that you choose. More in the <a href="privacy.html">privacy policy</a>.</p>
+      <p>For developers: <code>brain2 mcp</code> gives agents access to your vaults over MCP, and a local REST API covers the rest.</p>
+    </section>
+
+    <section class="wrap" id="download">
+      <h2>Download</h2>
+      <p class="meta">Version <span class="js-version">0.1.1</span> · <a class="js-notes" href="https://github.com/brain2app/app-brain2/releases/latest">Release notes</a></p>
+      <div class="grid downloads">
+        <a class="card dl" data-asset="mac-arm64.zip" href="https://github.com/brain2app/app-brain2/releases/download/0.1.1/BRAIN2-0.1.1-mac-arm64.zip">
+          <h3>macOS</h3><p>Apple silicon (M1 and newer)</p></a>
+        <a class="card dl" data-asset="mac-x64.zip" href="https://github.com/brain2app/app-brain2/releases/download/0.1.1/BRAIN2-0.1.1-mac-x64.zip">
+          <h3>macOS</h3><p>Intel</p></a>
+        <a class="card dl" data-asset="win-x64.exe" href="https://github.com/brain2app/app-brain2/releases/download/0.1.1/BRAIN2-0.1.1-win-x64.exe">
+          <h3>Windows</h3><p>64-bit installer</p></a>
+        <a class="card dl" data-asset="linux-x86_64.AppImage" href="https://github.com/brain2app/app-brain2/releases/download/0.1.1/BRAIN2-0.1.1-linux-x86_64.AppImage">
+          <h3>Linux</h3><p>AppImage, x86-64</p></a>
+      </div>
+      <p class="small">All files and checksums are on <a href="https://github.com/brain2app/app-brain2/releases/latest">GitHub Releases</a>.</p>
     </section>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <span>BRAIN2</span>
+      <a href="https://github.com/brain2app/app-brain2">GitHub</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+    </div>
+  </footer>
+
+  <script>
+    // Point the download links at the newest release. The links above already work without this.
+    (function () {
+      var ua = navigator.userAgent;
+      var os = /Windows/.test(ua) ? "win-x64.exe" : /Mac/.test(ua) ? "mac-arm64.zip" : /Linux/.test(ua) ? "linux-x86_64.AppImage" : null;
+      var label = { "win-x64.exe": "Download for Windows", "mac-arm64.zip": "Download for macOS", "linux-x86_64.AppImage": "Download for Linux" };
+      var cta = document.getElementById("cta-main");
+      function setMain() {
+        if (!os) return;
+        var link = document.querySelector('.dl[data-asset="' + os + '"]');
+        cta.href = link.href;
+        cta.textContent = label[os];
+      }
+      setMain();
+      fetch("https://api.github.com/repos/brain2app/app-brain2/releases/latest")
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (rel) {
+          var version = rel.tag_name.replace(/^v/, "");
+          document.querySelectorAll(".js-version").forEach(function (el) { el.textContent = version; });
+          document.querySelectorAll(".js-notes").forEach(function (el) { el.href = rel.html_url; });
+          document.querySelectorAll(".dl").forEach(function (el) {
+            var suffix = el.getAttribute("data-asset");
+            var asset = rel.assets.find(function (a) { return a.name.endsWith(suffix); });
+            if (asset) el.href = asset.browser_download_url;
+          });
+          setMain();
+        })
+        .catch(function () { /* keep the links in the page */ });
+    })();
+  </script>
 </body>
 </html>

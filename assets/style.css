@@ -51,3 +51,24 @@ h2 { font-size: 22px; margin: 36px 0 8px; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 footer .wrap { padding: 20px; display: flex; gap: 16px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+
+/* home page */
+.hero p.small, p.small { font-size: 15px; color: var(--muted); }
+.hero p.small { margin-top: 10px; }
+.hero .version { margin-top: 16px; }
+.shot { margin: 18px 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+.shot.wide { max-width: 1000px; margin: 8px auto 24px; padding: 0 20px; }
+.module { margin: 0 0 48px; }
+.module h3 { font-size: 19px; margin: 0 0 6px; }
+.module p { margin: 0; }
+.tag { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; vertical-align: middle; margin-left: 6px; }
+.steps li { margin-bottom: 10px; }
+.steps ul { margin-top: 6px; }
+code, kbd { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+a.card { text-decoration: none; color: var(--fg); }
+a.card:hover { border-color: var(--accent); }
+#download { padding-bottom: 16px; }
+@media (max-width: 560px) { header.top nav a:not(:last-child):not([href="#download"]) { display: none; } .hero h1 { font-size: 36px; } }
+.hero.wrap { padding: 24px 20px 40px; }
+.grid.downloads { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
